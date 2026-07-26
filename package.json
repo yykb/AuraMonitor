@@ -1,0 +1,38 @@
+{
+  "name": "air",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "check-types": "turbo run check-types",
+    "dev:web": "turbo run dev -F web",
+    "dev:server": "turbo run dev -F server",
+    "db:push": "turbo run db:push -F @air/db",
+    "db:studio": "turbo run db:studio -F @air/db",
+    "db:generate": "turbo run db:generate -F @air/db",
+    "db:migrate": "turbo run db:migrate -F @air/db",
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@air/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@air/config": "workspace:*",
+    "@biomejs/biome": "2.5.2",
+    "@types/node": "catalog:",
+    "husky": "latest",
+    "turbo": "^2.10.2",
+    "typescript": "catalog:",
+    "ultracite": "7.9.3"
+  },
+  "packageManager": "pnpm@9.15.0+sha512.76e2379760a4328ec4415815bcd6628dee727af3779aaa4c914e3944156c4299921a89f976381ee107d41f12cfa4b66681ca9c718f0668fa0831ed4c6d8ba56c"
+}

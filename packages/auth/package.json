@@ -1,0 +1,24 @@
+{
+  "name": "@air/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@air/db": "workspace:*",
+    "@air/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@air/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

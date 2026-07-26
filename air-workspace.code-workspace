@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": ".claude",
+			"path": "../../../../../../.claude"
+		},
+		{
+			"name": "air",
+			"path": "."
+		}
+	],
+	"settings": {
+		"emmet.showExpandedAbbreviation": "never",
+		"js/ts.tsdk.path": "node_modules/typescript/lib",
+		"js/ts.tsdk.promptToUseWorkspaceVersion": true
+	}
+}
